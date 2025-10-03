@@ -20,5 +20,26 @@ def printFun(x,n):
     print(x)
     printFun(x,n-1)
 
+# head recursion : where the work is done first and then the function is called recursively
+def printNum(x,n):
+    if(x>n):
+        return
+    
+    print(x)
+    printNum(x+1,n)
 
-printFun(x,n) 
+
+
+
+# tail recusrion || Backtracking
+
+
+def printN(x,n):
+    if(x>n):
+        return 
+    printN(x+1,n)
+    print(x)
+
+
+printN(x,n)    
+
